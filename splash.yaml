@@ -1,0 +1,10 @@
+flutter_native_splash:
+    color: "#ffffff" # Background color of the splash screen
+    image: assets/blueskieslogo.png # Path to the splash screen image
+    android: true # Enable splash screen for Android
+    ios: true # Enable splash screen for iOS
+    web: false # Enable splash screen for Web
+
+    android_12:
+        image: assets/blueskieslogo.png # Path to the splash screen image for Android 12+
+        color: "#ffffff" # Background color of the splash screen for Android 12+
